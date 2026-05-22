@@ -102,4 +102,4 @@ Built an interactive dashboard to analyze:
 https://drive.google.com/file/d/1Nb9smRdQd1LKykvSfA2x9EP5LlTnPrld/view?usp=drive_link
 
 ## Author
-**Sahinka Sarkar**
+Sahinka Sarkar

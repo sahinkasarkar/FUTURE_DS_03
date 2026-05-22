@@ -95,7 +95,7 @@ Built an interactive dashboard to analyze:
 
 ## Dashboard Preview
 
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](Dashboard.png)
 
 
 ## Power BI Dashboard File
